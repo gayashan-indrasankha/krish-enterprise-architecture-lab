@@ -17,11 +17,11 @@ on:
   push:
     branches: [main]
     paths:
-      - 'fx-rate-service/**'
-      - '.github/workflows/deploy-fx-rate-service.yml'
+      - "fx-rate-service/**"
+      - ".github/workflows/deploy-fx-rate-service.yml"
   pull_request:
     paths:
-      - 'fx-rate-service/**'
+      - "fx-rate-service/**"
   workflow_dispatch:
 
 permissions:
@@ -67,7 +67,7 @@ jobs:
 
   deploy:
     needs: build
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: ${{ false }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
