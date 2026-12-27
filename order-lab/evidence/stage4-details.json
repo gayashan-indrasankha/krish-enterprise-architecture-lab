@@ -1,0 +1,74 @@
+{
+  "immediate_counts": {
+    "PENDING": 200
+  },
+  "drain": {
+    "counts": {
+      "CONFIRMED": 150,
+      "REJECTED": 50
+    },
+    "seconds_after_load": 54.66,
+    "seconds_from_start": 55.86
+  },
+  "normal_outbox": {
+    "waiting": 0,
+    "published": 200
+  },
+  "outage_outbox": {
+    "waiting": 20,
+    "published": 200
+  },
+  "outage_orders": {
+    "PENDING": 20
+  },
+  "kafka_restarted_health_seconds": 12.67,
+  "recovery_outbox": {
+    "stats": {
+      "waiting": 0,
+      "published": 220
+    },
+    "seconds_after_healthy": 0.02
+  },
+  "recovery_orders": {
+    "counts": {
+      "CONFIRMED": 20
+    },
+    "seconds_after_publish": 27.14
+  },
+  "stock_before_replay": {
+    "DENIM-002": 66,
+    "HOODIE-003": 2,
+    "TSHIRT-001": 894
+  },
+  "replay_rows": 220,
+  "duplicate_delivery": {
+    "events": 220,
+    "duplicate_logs": 220,
+    "seconds_after_republish": 46.16,
+    "before": {
+      "DENIM-002": 66,
+      "HOODIE-003": 2,
+      "TSHIRT-001": 894
+    },
+    "after": {
+      "DENIM-002": 66,
+      "HOODIE-003": 2,
+      "TSHIRT-001": 894
+    },
+    "unchanged": true
+  },
+  "consumer_group": "GROUP             CONSUMER-ID                                            HOST            CLIENT-ID         #PARTITIONS     ASSIGNMENT\ninventory-service inventory-service-0b17e2ff-77c0-4e43-b633-d432fc31297f /172.21.0.1     inventory-service 0               -\ninventory-service inventory-service-8e4c1ee8-8383-464e-8df1-7ed77bb6e335 /172.21.0.1     inventory-service 0               -\n\nWarning: Consumer group 'inventory-service' is rebalancing.",
+  "scaled_drain": {
+    "counts": {
+      "CONFIRMED": 216,
+      "REJECTED": 84
+    },
+    "seconds_after_load": 45.31,
+    "seconds_from_start": 46.11
+  },
+  "scaled_member_counts": {
+    "total": 300,
+    "first": 96,
+    "second": 204
+  }
+}

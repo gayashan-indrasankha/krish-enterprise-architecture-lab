@@ -1,0 +1,5 @@
+POST http://localhost:3000/orders  requests=20 concurrency=10
+
+Status codes   { '503': 20 }
+Throughput     59.3 orders/s  (0.3 s total)
+Latency        p50 140 ms   p95 194 ms   p99 194 ms   max 194 ms

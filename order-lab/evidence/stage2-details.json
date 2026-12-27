@@ -1,0 +1,39 @@
+{
+  "cache_keys": [
+    "fx:USD-EUR",
+    "fx:USD-LKR",
+    "fx:USD-GBP"
+  ],
+  "cache_ttl_seconds": "20",
+  "cache_value": "{\"rate\":300.907879,\"asOf\":\"2026-12-27T07:20:00.000Z\"}",
+  "cache_sample": {
+    "status": 201,
+    "body": {
+      "order": {
+        "id": "5b01ba8e-db97-4693-bfa9-252620a6ec7a",
+        "sku": "TSHIRT-001",
+        "quantity": 1,
+        "currency": "LKR",
+        "unit_price_usd": "8.50",
+        "fx_rate": "300.907879",
+        "total": "2557.72",
+        "status": "CONFIRMED",
+        "reason": null,
+        "created_at": "2026-12-27T07:20:21.765Z",
+        "updated_at": "2026-12-27T07:20:21.765Z"
+      },
+      "fx": {
+        "rate": 300.907879,
+        "asOf": "2026-12-27T07:20:00.000Z",
+        "source": "cache"
+      },
+      "timings": {
+        "fxMs": 1,
+        "inventoryMs": 213,
+        "dbMs": 2,
+        "totalMs": 215
+      }
+    },
+    "elapsed_ms": 219
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "status": 201,
+    "body": {
+      "order": {
+        "id": "76805c17-5345-4360-b121-1442dfcf94fb",
+        "sku": "DENIM-002",
+        "quantity": 2,
+        "currency": "LKR",
+        "unit_price_usd": "24.00",
+        "fx_rate": "300.966186",
+        "total": "14446.38",
+        "status": "CONFIRMED",
+        "reason": null,
+        "created_at": "2026-12-27T07:19:29.765Z",
+        "updated_at": "2026-12-27T07:19:29.765Z"
+      },
+      "fx": {
+        "rate": 300.966186,
+        "asOf": "2026-12-27T07:19:00.000Z",
+        "source": "api"
+      },
+      "timings": {
+        "fxMs": 154,
+        "inventoryMs": 231,
+        "dbMs": 5,
+        "totalMs": 390
+      }
+    },
+    "elapsed_ms": 401
+  },
+  "inventory_down_single": {
+    "status": 503,
+    "body": {
+      "message": "Inventory service unreachable",
+      "error": "Service Unavailable",
+      "statusCode": 503
+    },
+    "elapsed_ms": 19
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "sample_accepted": {
+    "status": 202,
+    "body": {
+      "order": {
+        "id": "24602723-f809-4413-8b33-dbda6052ea11",
+        "sku": "TSHIRT-001",
+        "quantity": 1,
+        "currency": "EUR",
+        "unit_price_usd": "8.50",
+        "fx_rate": "0.917107",
+        "total": "7.80",
+        "status": "PENDING",
+        "reason": null,
+        "created_at": "2026-12-27T07:21:42.661Z",
+        "updated_at": "2026-12-27T07:21:42.661Z"
+      },
+      "fx": {
+        "rate": 0.917107,
+        "asOf": "2026-12-27T07:21:00.000Z",
+        "source": "api"
+      },
+      "timings": {
+        "fxMs": 150,
+        "dbMs": 4,
+        "publishMs": 75,
+        "totalMs": 230
+      },
+      "next": "GET /orders/24602723-f809-4413-8b33-dbda6052ea11"
+    },
+    "elapsed_ms": 244
+  },
+  "sample_confirmed": {
+    "status": "CONFIRMED",
+    "poll_seconds": 1.02
+  },
+  "immediate_counts": {
+    "CONFIRMED": 3,
+    "PENDING": 197
+  },
+  "drain": {
+    "counts": {
+      "CONFIRMED": 150,
+      "REJECTED": 50
+    },
+    "seconds_after_load": 43.09,
+    "seconds_from_start": 44.12
+  },
+  "inventory_down_counts": {
+    "PENDING": 30
+  },
+  "inventory_recovery": {
+    "counts": {
+      "CONFIRMED": 20,
+      "REJECTED": 10
+    },
+    "seconds_after_restart": 6.92
+  },
+  "dual_write_http": {
+    "status": 500,
+    "body": {
+      "statusCode": 500,
+      "message": "Internal server error"
+    },
+    "elapsed_ms": 1596
+  },
+  "dual_write_saved": {
+    "id": "22fd8b21-1c93-4a49-84a4-ccfe32dc526f",
+    "status": "PENDING",
+    "new_rows": 1
+  },
+  "kafka_restarted_health_seconds": 12.7,
+  "dual_write_after_recovery": {
+    "id": "22fd8b21-1c93-4a49-84a4-ccfe32dc526f",
+    "status": "PENDING"
+  }
+}

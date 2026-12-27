@@ -1,0 +1,6 @@
+POST http://localhost:3000/orders  requests=200 concurrency=10
+
+Status codes   { '201': 150, '409': 50 }
+FX source      { none: 50, cache: 150 }
+Throughput     43.8 orders/s  (4.6 s total)
+Latency        p50 220 ms   p95 278 ms   p99 298 ms   max 333 ms
